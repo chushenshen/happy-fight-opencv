@@ -1,3 +1,5 @@
+
+
 # 基于opencv的模板匹配制作的 记牌器
 
 
@@ -43,7 +45,7 @@
 
 ```powershell
 # 安装 opencv 使用清华镜像下载
-pip install python-opencv -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install opencv-python -i https://pypi.tuna.tsinghua.edu.cn/simple
 pip install win32gui -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 ## 进入正题
@@ -197,5 +199,3 @@ git仓库中上传了成品文件，下载即可体验
 ok，目前为止我们已经可以准确识别出自己的卡牌和数量，下一篇文章中我们将继续演示识别其他玩家的出牌和地板，以及剩余的扑克，和出牌过程中的动态修改剩余纸牌数量
 
 模板文件我已经整理好，在代码仓库中
-
-
